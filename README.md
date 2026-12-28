@@ -123,7 +123,7 @@ football-xg-pipeline/
 Pre-processed feature CSVs are included in `data/processed/` so the full modeling, benchmarking, and test suite run immediately without downloading raw StatsBomb JSON archives.
 
 ```bash
-git clone https://github.com/dcarrilloxx/football-xg-pipeline.git
+git clone https://github.com/dcarrillomaillo/football-xg-pipeline.git
 cd football-xg-pipeline
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
