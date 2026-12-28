@@ -1,0 +1,27 @@
+{
+  "n_players_filtered_ge_30": 155,
+  "silhouette_by_k": {
+    "2": 0.3683,
+    "3": 0.2868,
+    "4": 0.3137,
+    "5": 0.2982,
+    "6": 0.2467
+  },
+  "k_chosen": 4,
+  "cluster_sizes": {
+    "0": 55,
+    "1": 27,
+    "2": 7,
+    "3": 66
+  },
+  "cluster_names": {
+    "0": "Finalizadores de área (alto xG)",
+    "1": "Especialistas balón parado / media distancia",
+    "2": "Rematadores aéreos / área",
+    "3": "Atacantes mixtos / polivalentes"
+  },
+  "pca_var_explained_pct": [
+    62.69,
+    13.34
+  ]
+}

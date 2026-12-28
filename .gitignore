@@ -1,0 +1,52 @@
+# Python & bytecode
+__pycache__/
+*.py[codz]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & linters
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets & local env
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Raw datasets & large artifacts (never commit raw StatsBomb JSONs or model binaries)
+data/raw/
+data/raw_data/*
+!data/raw_data/.gitkeep
+data/processed/shots_ff_long.csv
+outputs/w3_predicciones_mundial.csv
+*.parquet
+*.feather
+*.h5
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+tempCodeRunnerFile.py

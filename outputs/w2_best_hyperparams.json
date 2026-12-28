@@ -1,0 +1,25 @@
+{
+  "best_logreg_l2_C": 1.0,
+  "best_logreg_l1_C": 5.0,
+  "best_logreg_l1_nonzero_coefs": 19,
+  "best_knn_scaled": {
+    "n_neighbors": 151,
+    "weights": "uniform",
+    "cv_log_loss": 0.3055
+  },
+  "best_knn_unscaled": {
+    "n_neighbors": 151,
+    "cv_log_loss": 0.3156
+  },
+  "best_rf": {
+    "max_depth": 10,
+    "min_samples_leaf": 10,
+    "cv_log_loss": 0.2958
+  },
+  "best_hgb": {
+    "max_depth": 3,
+    "learning_rate": 0.03,
+    "min_samples_leaf": 25,
+    "cv_log_loss": 0.293
+  }
+}

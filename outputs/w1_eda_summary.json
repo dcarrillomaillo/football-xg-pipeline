@@ -1,0 +1,78 @@
+{
+  "raw_shots": 21181,
+  "clean_shots": 20908,
+  "clean_goals": 2462,
+  "clean_goal_rate_pct": 11.78,
+  "zone_inside_box_pct_shots": 60.94,
+  "zone_inside_box_goal_rate_pct": 16.59,
+  "zone_outside_box_goal_rate_pct": 4.26,
+  "teams_bias": {
+    "n_matches": 867,
+    "n_seasons": 18,
+    "barcelona_matches": 525,
+    "barcelona_matches_pct": 60.55,
+    "barcelona_shots": 8163,
+    "barcelona_shots_pct": 39.04
+  },
+  "players": {
+    "n_players_total": 1310,
+    "n_players_ge_30_shots": 155,
+    "median_shots_per_player": 4.0,
+    "top_shooter": "Lionel Andrés Messi Cuccittini",
+    "top_shooter_shots": 2278,
+    "top_shooter_goals": 412,
+    "top_shooter_goal_rate_pct": 18.09
+  },
+  "breakdown": {
+    "position_stats": {
+      "Delantero": {
+        "shots": 11387,
+        "goals": 1671,
+        "rate_pct": 14.67
+      },
+      "Mediocentro": {
+        "shots": 6515,
+        "goals": 553,
+        "rate_pct": 8.49
+      },
+      "Defensa": {
+        "shots": 3005,
+        "goals": 238,
+        "rate_pct": 7.92
+      },
+      "Portero": {
+        "shots": 1,
+        "goals": 0,
+        "rate_pct": 0.0
+      }
+    },
+    "body_part_stats": {
+      "Right Foot": {
+        "shots": 10450,
+        "rate_pct": 11.58
+      },
+      "Left Foot": {
+        "shots": 7388,
+        "rate_pct": 12.24
+      },
+      "Head": {
+        "shots": 3021,
+        "rate_pct": 11.02
+      },
+      "Other": {
+        "shots": 49,
+        "rate_pct": 30.61
+      }
+    },
+    "shot_type_stats": {
+      "Open Play": {
+        "shots": 19588,
+        "rate_pct": 12.04
+      },
+      "Free Kick": {
+        "shots": 1320,
+        "rate_pct": 7.8
+      }
+    }
+  }
+}

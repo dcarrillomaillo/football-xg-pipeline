@@ -1,0 +1,32 @@
+train_regime,eval_set,model,n_train,n_eval,n_eval_matches,roc_auc,pr_auc,log_loss,brier_score,ece_10bins,pred_mean,actual_mean
+Nomes La Liga Train,La Liga Test,Baseline W1,16700,4208,174,0.72245,0.29559,0.32227,0.09366,0.01436,0.12135,0.11549
+Nomes La Liga Train,Mundial Test,Baseline W1,16700,579,26,0.74017,0.31323,0.29426,0.08417,0.01927,0.11877,0.10363
+Nomes La Liga Train,Mundial complet (128 partits),Baseline W1,16700,3063,128,0.74702,0.2709,0.28,0.07893,0.03054,0.12424,0.0937
+Nomes La Liga Train,La Liga Test,LogReg L2 (W3),16700,4208,174,0.81145,0.44199,0.28297,0.08223,0.00827,0.12238,0.11549
+Nomes La Liga Train,Mundial Test,LogReg L2 (W3),16700,579,26,0.79868,0.44464,0.26355,0.07414,0.02122,0.1056,0.10363
+Nomes La Liga Train,Mundial complet (128 partits),LogReg L2 (W3),16700,3063,128,0.80376,0.39591,0.25103,0.07011,0.01356,0.10678,0.0937
+Nomes La Liga Train,La Liga Test,Random Forest (W3),16700,4208,174,0.79931,0.43186,0.28795,0.08333,0.01166,0.12136,0.11549
+Nomes La Liga Train,Mundial Test,Random Forest (W3),16700,579,26,0.81602,0.44506,0.25989,0.0744,0.02631,0.11017,0.10363
+Nomes La Liga Train,Mundial complet (128 partits),Random Forest (W3),16700,3063,128,0.79856,0.37773,0.25399,0.07108,0.01912,0.10899,0.0937
+Nomes La Liga Train,La Liga Test,HistGradientBoosting (W3),16700,4208,174,0.80714,0.44269,0.28417,0.08229,0.01089,0.12192,0.11549
+Nomes La Liga Train,Mundial Test,HistGradientBoosting (W3),16700,579,26,0.81357,0.44273,0.2611,0.07457,0.01411,0.10998,0.10363
+Nomes La Liga Train,Mundial complet (128 partits),HistGradientBoosting (W3),16700,3063,128,0.79531,0.38132,0.25394,0.07078,0.0183,0.10877,0.0937
+La Liga + Mundial Train,La Liga Test,Baseline W1,19184,4208,174,0.72231,0.29557,0.32203,0.09352,0.01347,0.11687,0.11549
+La Liga + Mundial Train,Mundial Test,Baseline W1,19184,579,26,0.74011,0.3132,0.29364,0.08391,0.01447,0.11443,0.10363
+La Liga + Mundial Train,La Liga Test,LogReg L2 (W3),19184,4208,174,0.81126,0.44264,0.28275,0.08213,0.00659,0.12033,0.11549
+La Liga + Mundial Train,Mundial Test,LogReg L2 (W3),19184,579,26,0.80006,0.44509,0.26329,0.0741,0.02197,0.10329,0.10363
+La Liga + Mundial Train,La Liga Test,Random Forest (W3),19184,4208,174,0.80042,0.4344,0.28742,0.08321,0.00869,0.11915,0.11549
+La Liga + Mundial Train,Mundial Test,Random Forest (W3),19184,579,26,0.8139,0.44201,0.26042,0.07443,0.02818,0.1073,0.10363
+La Liga + Mundial Train,La Liga Test,HistGradientBoosting (W3),19184,4208,174,0.80822,0.44592,0.28356,0.08206,0.0117,0.12036,0.11549
+La Liga + Mundial Train,Mundial Test,HistGradientBoosting (W3),19184,579,26,0.81057,0.45203,0.25972,0.07381,0.01413,0.10596,0.10363
+Nomes Mundial Train,Mundial Test,Baseline W1,2484,579,26,0.73995,0.3131,0.29477,0.08378,0.02083,0.08675,0.10363
+Nomes Mundial Train,La Liga Test,Baseline W1,2484,4208,174,0.72223,0.29556,0.32643,0.09424,0.02734,0.08827,0.11549
+Nomes Mundial Train,Mundial Test,LogReg L2 (W3),2484,579,26,0.80209,0.42589,0.26872,0.07579,0.0224,0.09282,0.10363
+Nomes Mundial Train,La Liga Test,LogReg L2 (W3),2484,4208,174,0.7999,0.42534,0.2889,0.08353,0.01052,0.10831,0.11549
+Nomes Mundial Train,Mundial Test,Random Forest (W3),2484,579,26,0.7736,0.40051,0.28083,0.07944,0.0162,0.09293,0.10363
+Nomes Mundial Train,La Liga Test,Random Forest (W3),2484,4208,174,0.77981,0.38938,0.29993,0.08706,0.01548,0.10472,0.11549
+Nomes Mundial Train,Mundial Test,HistGradientBoosting (W3),2484,579,26,0.78041,0.36747,0.28282,0.08056,0.01864,0.0877,0.10363
+Nomes Mundial Train,La Liga Test,HistGradientBoosting (W3),2484,4208,174,0.78348,0.36688,0.30083,0.08764,0.01277,0.10344,0.11549
+Referencia externa StatsBomb,La Liga Test,Benchmark: statsbomb_xg,0,4208,174,0.80713,0.44849,0.28397,0.082,0.01391,0.1054,0.11549
+Referencia externa StatsBomb,Mundial Test,Benchmark: statsbomb_xg,0,579,26,0.79255,0.43999,0.26734,0.07469,0.01606,0.09441,0.10363
+Referencia externa StatsBomb,Mundial complet (128 partits),Benchmark: statsbomb_xg,0,3063,128,0.79724,0.40082,0.25132,0.06977,0.00775,0.09399,0.0937

@@ -1,0 +1,5 @@
+paso,tiros,eliminados,motivo
+0_eventos_shot_raw_laliga,21181,0,Todos los eventos Shot de los 867 partidos de La Liga
+1_sin_penaltis,20936,245,"Penalty (77.96% gol, mecánica fija distinta a juego abierto)"
+2_sin_tiros_campo_propio_x<60,20910,26,Tiros desde campo propio x < 60 (0 goles)
+3_sin_corners_directos,20908,2,"Corner directo (intento de gol olímpico desde y=0.7, 0 goles)"
